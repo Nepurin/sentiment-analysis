@@ -21,5 +21,6 @@ Hasil Visualisasi
 
 Deskripsi
 Notebook ini menganalisis komentar pelanggan menggunakan model NLP multilingual.  
-Hasilnya divisualisasikan dalam bentuk Pie Chart distribusi sentimen dan WordCloud kata populer.  
+Hasilnya divisualisasikan dalam bentuk Pie Chart distribusi sentimen dan WordCloud kata populer serta Tabel yang bersikap research. 
 
+Cocok untuk Brand Monitoring dan Reputasi Online.  
